@@ -4,9 +4,11 @@ Bento organizes macOS menu bar icons into categories and a **••• More** me
 
 This repository distributes signed, notarized builds for Apple silicon and Intel Macs running macOS 15 or later.
 
-## Upgrading from CleanBar
+## Upgrading from CleanBar or Bento 0.5
 
-Quit CleanBar before upgrading. Homebrew users can run `brew update` and `brew upgrade --cask yanda/tap/bento`, then open Bento. If you installed manually, move the old app out of Applications before opening Bento. On first launch Bento imports your existing layout if needed, leaving the original file in place for rollback.
+Quit the previous app. If you use Homebrew, run `brew update` followed by `brew upgrade --cask yanda/tap/bento`. If you installed manually, replace the previous app in Applications.
+
+Bento 0.6 uses the new identifier `com.yanda.Bento`. macOS may ask you to approve Accessibility again on each Mac. Select the current `/Applications/Bento.app`. Bento automatically imports saved layouts, updates its built-in icon names and preserves category order and display profiles.
 
 ## Install
 
